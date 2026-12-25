@@ -1,0 +1,43 @@
+Baruch Spinoza（巴魯赫．斯賓諾莎）
+
+Political Treatise · Chapter I. Introduction · Translated by R. H. M. Elwes · [Collected Works of Baruch Spinoza](https://www.delphiclassics.com/shop/baruch-spinoza/) · Delphi Classics · 2019
+
+---
+
+## Chapter I. Introduction.（第一章　緒論）
+
+PHILOSOPHERS CONCEIVE OF the passions which harass us as vices into which men fall by their own fault, and, therefore, generally deride, bewail, or blame them, or execrate them, if they wish to seem unusually pious. And so they think they are doing something wonderful, and reaching the pinnacle of learning, when they are clever enough to bestow manifold praise on such human nature, as is nowhere to be found, and to make verbal attacks on that which, in fact, exists. For they conceive of men, not as they are, but as they themselves would like them to be. Whence it has come to pass that, instead of ethics, they have generally written satire, and that they have never conceived a theory of politics, which could be turned to use, but such as might be taken for a chimera, or might have been formed in Utopia, or in that golden age of the poets when, to be sure, there was least need of it. Accordingly, as in all sciences, which have a useful application, so especially in that of politics, theory is supposed to be at variance with practice; and no men are esteemed less fit to direct public affairs than theorists or philosophers.
+
+哲學家把折磨我們的種種激情看作人的惡習，以為人是咎由自取才染上這些惡習的。所以，他們通常對激情或譏笑，或悲歎，或譴責，若想顯得格外敬虔，便痛加咒罵。只要有本事把世間根本找不到的人性讚得天花亂墜，再把實際存在的人性痛斥一番，他們便自以為做了一件了不起的事，學問也已登峰造極。因為他們設想人，心裡想的是自己希望人有的樣子，至於人本來如何，他們倒不去想。結果，他們寫下的多半是諷刺文，哪裡是倫理學。他們也從未構想出一套能派上用場的政治理論。那樣的理論，人們盡可看作奇想，以為出自烏托邦，或詩人筆下的黃金時代。偏偏在那個時代，這樣的理論最是用不著。因此，一切有實際用途的學問，人們都以為理論與實踐相左，政治學尤其如此。在人們眼中，最不宜主持公共事務的，莫過於理論家和哲學家。
+
+**2.** But statesmen, on the other hand, are suspected of plotting against mankind, rather than consulting their interests, and are esteemed more crafty than learned. No doubt nature has taught them, that vices will exist, while men do. And so, while they study to anticipate human wickedness, and that by arts, which experience and long practice have taught, and which men generally use under the guidance more of fear than of reason, they are thought to be enemies of religion, especially by divines, who believe that supreme authorities should handle public affairs in accordance with the same rules of piety, as bind a private individual. Yet there can be no doubt, that statesmen have written about politics far more happily than philosophers. For, as they had experience for their mistress, they taught nothing that was inconsistent with practice.
+
+**2.** 政治家呢，人們又疑心他們一味算計世人，少有為世人謀利的時候，認為他們機巧有餘，學問不足。自然無疑早已教會他們，只要世上還有人，惡習便不會絕跡。因此，他們費心防範人作惡，憑的是經驗和長年實踐傳授的手段。人採取這些手段，多半出於恐懼，少有出於理性的。於是他們便被視為宗教的仇敵，神學家尤其這麼看，因為神學家相信，約束私人行止的敬虔準則，掌握最高權力的人處理公務也該一體遵守。不過，有一點無可置疑，政治家談政治，寫得比哲學家高明得多。他們以經驗為師，所教的沒有一件與實踐不合。
+
+**3.** And, certainly, I am fully persuaded that experience has revealed all conceivable sorts of commonwealth, which are consistent with men’s living in unity, and likewise the means by which the multitude may be guided or kept within fixed bounds. So that I do not believe that we can by meditation discover in this matter anything not yet tried and ascertained, which shall be consistent with experience or practice. For men are so situated, that they cannot live without some general law. But general laws and public affairs are ordained and managed by men of the utmost acuteness, or, if you like, of great cunning or craft. And so it is hardly credible, that we should be able to conceive of anything serviceable to a general society, that occasion or chance has not offered, or that men, intent upon their common affairs, and seeking their own safety, have not seen for themselves.
+
+**3.** 我深信，凡是人們能夠和睦共處的國家體制，只要想得到，經驗就早已一一揭示。引導民眾或把他們約束在一定範圍內的手段，也是如此。所以我不相信，在這件事上，憑沉思就能發現什麼既合乎經驗或實踐，卻從未經人試過、證實過的辦法。人的處境使他們離了某種共同法則便無法生活。制定共同法則、經理公共事務的，又都是極其精明的人。說他們極富心機、老於權謀也隨你。若說我們竟能想出一件有益於整個社會的事，歷來的時勢與機緣從未讓人遇上，專心照料公共事務、謀求自身安全的人也從未親自看出來，那實在難以置信。
+
+**4.** Therefore, on applying my mind to politics, I have resolved to demonstrate by a certain and undoubted course of argument, or to deduce from the very condition of human nature, not what is new and unheard of, but only such things as agree best with practice. And that I might investigate the subject-matter of this science with the same freedom of spirit as we generally use in mathematics, I have laboured carefully, not to mock, lament, or execrate, but to understand human actions; and to this end I have looked upon passions, such as love, hatred, anger, envy, ambition, pity, and the other perturbations of the mind, not in the light of vices of human nature, but as properties, just as pertinent to it, as are heat, cold, storm, thunder, and the like to the nature of the atmosphere, which phenomena, though inconvenient, are yet necessary, and have fixed causes, by means of which we endeavour to understand their nature, and the mind has just as much pleasure in viewing them aright, as in knowing such things as flatter the senses.
+
+**4.** 因此，我潛心研究政治時便已決意，要以確鑿無疑的論證加以證明，或直接從人性本來的情狀推演出來的，只限於最切合實踐的事，無意標新立異，發人所未聞。為了能像平日研究數學一樣，以同樣自由的心境探究這門學問的對象，對於人的行為，我一直勉力做到不嘲笑，不悲歎，不咒罵，只求理解。為此，我把愛、恨、憤怒、嫉妒、野心、憐憫以及其他攪動心靈的激情，都看作人性固有的特質，正如冷、熱、風暴、雷鳴之類是大氣本性固有的特質，並不把它們看作人性的惡習。這些現象雖給人帶來不便，卻都是必然的，各有其確定的原因。我們憑這些原因力求理解它們的本性。心靈如實觀照這些現象所得的喜悅，絲毫不下於認識那些取悅感官的事物所得的喜悅。
+
+**5.** For this is certain, and we have proved its truth in our Ethics,¹ that men are of necessity liable to passions, and so constituted as to pity those who are ill, and envy those who are well off; and to be prone to vengeance more than to mercy: and moreover, that every individual wishes the rest to live after his own mind, and to approve what he approves, and reject what he rejects. And so it comes to pass, that, as all are equally eager to be first, they fall to strife, and do their utmost mutually to oppress one another; and he who comes out conqueror is more proud of the harm he has done to the other, than of the good he has done to himself. And although all are persuaded, that religion, on the contrary, teaches every man to love his neighbour as himself, that is to defend another’s right just as much as his own, yet we showed that this persuasion has too little power over the passions. It avails, indeed, in the hour of death, when disease has subdued the very passions, and man lies inert, or in temples, where men hold no traffic, but least of all, where it is most needed, in the law-court or the palace. We showed too, that reason can, indeed, do much to restrain and moderate the passions, but we saw at the same time, that the road, which reason herself points out, is very steep;² so that such as persuade themselves, that the multitude or men distracted by politics can ever be induced to live according to the bare dictate of reason, must be dreaming of the poetic golden age, or of a stage-play.
+
+**5.** 有一點是確定的，我們也已在《倫理學》中證明。人必然會受激情支配。依人的天性，見人遭殃便憐憫，見人得意便嫉妒，報復之心又往往勝過寬仁之心。再說，人人都想讓其餘的人照自己的心意生活，贊成自己所贊成的，拒斥自己所拒斥的。人人都同樣急於爭先，於是彼此爭鬥，竭盡全力相互壓迫。最後得勝的人，最得意的倒是自己害了對方多少，至於自己得了多少好處，還在其次。誠然，大家深信宗教教人的正相反，要人人愛鄰如己，維護別人的權利一如維護自己的權利。然而我們已經說明，這種信念對激情的約束力太小。它固然在臨終時管用，那時疾病已把激情本身壓了下去，人也動彈不得。在殿堂裡也管用，那裡沒有人做買賣。偏偏到了最需要它的地方，到了法庭或宮廷，它最不管用。我們也說明了，理性對抑制和調節激情，確實大有可為。同時我們也看到，理性自己指出的路極為陡峭。所以，誰若深信有朝一日能勸得民眾，或是被政事弄得心神不寧的人，單憑理性的指示生活，他準是在夢想詩人筆下的黃金時代，或是舞臺上的一齣戲。
+
+**6.** A dominion then, whose well-being depends on any man’s good faith, and whose affairs cannot be properly administered, unless those who are engaged in them will act honestly, will be very unstable. On the contrary, to insure its permanence, its public affairs should be so ordered, that those who administer them, whether guided by reason or passion, cannot be led to act treacherously or basely. Nor does it matter to the security of a dominion, in what spirit men are led to rightly administer its affairs. For liberality of spirit, or courage, is a private virtue; but the virtue of a state is its security.
+
+**6.** 一個政體的安危若繫於某個人的誠信，政務非得經辦的人肯誠實行事才能辦好，這個政體必定極不穩固。反過來，要使它長久，公共事務就該安排得讓掌事者無論受理性引導，還是受激情驅使，都不致背信棄義，行卑劣之事。只要他們把政事辦好，究竟出於什麼心意，對政體的安全並無關係。因為胸襟開闊或勇毅，是個人的德性。國家的德性則在於自身的安全。
+
+**7.** Lastly, inasmuch as all men, whether barbarous or civilized, everywhere frame customs, and form some kind of civil state, we must not, therefore, look to proofs of reason for the causes and natural bases of dominion, but derive them from the general nature or position of mankind, as I mean to do in the next chapter.
+
+**7.** 最後，無論未開化或已開化的人，無論在哪裡都會立下習俗，組成某種公民社會。因此，統治權的成因及其自然根基，不能向理性的論證中去尋，當從人類共同的本性或處境推求。下一章我就要這樣做。
+
+---
+
+## Notes（原註）
+
+¹ Ethics, iv. 4, Coroll. iii. 31, note; 32, note.
+
+² Ibid., v. 42, note.

@@ -12,29 +12,29 @@ Lifetime achievement selections · 269 texts · 510 source notes
 
 ### [Philosophers](Genius/Philosophers/)
 
-| Collection | Died | Texts |
-| :--- | ---: | ---: |
-| [Adam Smith](Genius/Philosophers/Adam%20Smith/) | 1790 | 11 |
-| [Alexis de Tocqueville](Genius/Philosophers/Alexis%20de%20Tocqueville/) | 1859 | 6 |
-| [Baruch Spinoza](Genius/Philosophers/Baruch%20Spinoza/) | 1677 | 7 |
-| [Francis Bacon](Genius/Philosophers/Francis%20Bacon/) | 1626 | 1 |
-| [Jean le Rond d’Alembert](Genius/Philosophers/Jean%20le%20Rond%20d%E2%80%99Alembert/) | 1783 | 4 |
-| [Joseph A. Schumpeter](Genius/Philosophers/Joseph%20A.%20Schumpeter/) | 1950 | 7 |
-| [Karl Marx](Genius/Philosophers/Karl%20Marx/) | 1883 | 23 |
-| [Oswald Spengler](Genius/Philosophers/Oswald%20Spengler/) | 1936 | 5 |
-| [Søren Kierkegaard](Genius/Philosophers/S%C3%B8ren%20Kierkegaard/) | 1855 | 1 |
-| [Walter Benjamin](Genius/Philosophers/Walter%20Benjamin/) | 1940 | 1 |
+| Collection | Born | Died | Texts |
+| :--- | ---: | ---: | ---: |
+| [Adam Smith](Genius/Philosophers/Adam%20Smith/) | 1723[^smith] | 1790-07-17 | 11 |
+| [Alexis de Tocqueville](Genius/Philosophers/Alexis%20de%20Tocqueville/) | 1805-07-29 | 1859-04-16 | 6 |
+| [Baruch Spinoza](Genius/Philosophers/Baruch%20Spinoza/) | 1632-11-24 | 1677-02-21 | 7 |
+| [Francis Bacon](Genius/Philosophers/Francis%20Bacon/) | 1561-01-22 | 1626-04-09 | 1 |
+| [Jean le Rond d’Alembert](Genius/Philosophers/Jean%20le%20Rond%20d%E2%80%99Alembert/) | 1717-11-16 | 1783-10-29 | 4 |
+| [Joseph A. Schumpeter](Genius/Philosophers/Joseph%20A.%20Schumpeter/) | 1883-02-08 | 1950-01-08 | 7 |
+| [Karl Marx](Genius/Philosophers/Karl%20Marx/) | 1818-05-05 | 1883-03-14 | 23 |
+| [Oswald Spengler](Genius/Philosophers/Oswald%20Spengler/) | 1880-05-29 | 1936-05-08 | 5 |
+| [Søren Kierkegaard](Genius/Philosophers/S%C3%B8ren%20Kierkegaard/) | 1813-05-05 | 1855-11-11 | 1 |
+| [Walter Benjamin](Genius/Philosophers/Walter%20Benjamin/) | 1892-07-15 | 1940-09-26 | 1 |
 
 ### [Belletrists](Genius/Belletrists/)
 
-| Collection | Died | Texts |
-| :--- | ---: | ---: |
-| [Friedrich Nietzsche](Genius/Belletrists/Friedrich%20Nietzsche/) | 1900 | 30 |
-| [Johann Wolfgang von Goethe](Genius/Belletrists/Goethe/) | 1832 | 49 |
-| [Jean-Jacques Rousseau](Genius/Belletrists/Jean-Jacques%20Rousseau/) | 1778 | 12 |
-| [Michel de Montaigne](Genius/Belletrists/Michel%20de%20Montaigne/) | 1592 | 30 |
-| [Plutarch](Genius/Belletrists/Plutarch/) | c. 120 | 60 |
-| [Theodore Roosevelt](Genius/Belletrists/Theodore%20Roosevelt/) | 1919 | 22 |
+| Collection | Born | Died | Texts |
+| :--- | ---: | ---: | ---: |
+| [Friedrich Nietzsche](Genius/Belletrists/Friedrich%20Nietzsche/) | 1844-10-15 | 1900-08-25 | 30 |
+| [Johann Wolfgang von Goethe](Genius/Belletrists/Goethe/) | 1749-08-28 | 1832-03-22 | 49 |
+| [Jean-Jacques Rousseau](Genius/Belletrists/Jean-Jacques%20Rousseau/) | 1712-06-28 | 1778-07-02 | 12 |
+| [Michel de Montaigne](Genius/Belletrists/Michel%20de%20Montaigne/) | 1533-02-28 | 1592-09-13 | 30 |
+| [Plutarch](Genius/Belletrists/Plutarch/) | c. 45 CE | c. 120 CE | 60 |
+| [Theodore Roosevelt](Genius/Belletrists/Theodore%20Roosevelt/) | 1858-10-27 | 1919-01-06 | 22 |
 
 ## [Talent](Talent/)
 
@@ -42,9 +42,9 @@ Intellectuals · 4 texts · 8 source notes
 
 ### [Historical Interpreters](Talent/Historical%20Interpreters/)
 
-| Collection | Died | Texts |
-| :--- | ---: | ---: |
-| [Carl L. Becker](Talent/Historical%20Interpreters/Carl%20L.%20Becker/) | 1945 | 4 |
+| Collection | Born | Died | Texts |
+| :--- | ---: | ---: | ---: |
+| [Carl L. Becker](Talent/Historical%20Interpreters/Carl%20L.%20Becker/) | 1873-09-07 | 1945-04-10 | 4 |
 
 ## Reading the collection
 
@@ -71,3 +71,5 @@ with Path("catalogue.jsonl").open(encoding="utf-8") as catalogue:
             text = Path(note["path"]).read_text(encoding="utf-8")
             print(note["title"], len(text))
 ```
+
+[^smith]: Adam Smith’s exact birth date is unknown. His [recorded baptism](https://www.gla.ac.uk/explore/adamsmith300/explorelearn/life/biography/) on 5 June 1723 (Old Style) corresponds to [16 June 1723](https://archives.collections.ed.ac.uk/agents/people/1298) in the Gregorian calendar.

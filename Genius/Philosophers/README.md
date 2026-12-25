@@ -2,15 +2,17 @@
 
 [Genius](../) · [Full catalogue](../../)
 
-| Collection | Died | Texts |
-| :--- | ---: | ---: |
-| [Adam Smith](Adam%20Smith/) | 1790 | 11 |
-| [Alexis de Tocqueville](Alexis%20de%20Tocqueville/) | 1859 | 6 |
-| [Baruch Spinoza](Baruch%20Spinoza/) | 1677 | 7 |
-| [Francis Bacon](Francis%20Bacon/) | 1626 | 1 |
-| [Jean le Rond d’Alembert](Jean%20le%20Rond%20d%E2%80%99Alembert/) | 1783 | 4 |
-| [Joseph A. Schumpeter](Joseph%20A.%20Schumpeter/) | 1950 | 7 |
-| [Karl Marx](Karl%20Marx/) | 1883 | 23 |
-| [Oswald Spengler](Oswald%20Spengler/) | 1936 | 5 |
-| [Søren Kierkegaard](S%C3%B8ren%20Kierkegaard/) | 1855 | 1 |
-| [Walter Benjamin](Walter%20Benjamin/) | 1940 | 1 |
+| Collection | Born | Died | Texts |
+| :--- | ---: | ---: | ---: |
+| [Adam Smith](Adam%20Smith/) | 1723[^smith] | 1790-07-17 | 11 |
+| [Alexis de Tocqueville](Alexis%20de%20Tocqueville/) | 1805-07-29 | 1859-04-16 | 6 |
+| [Baruch Spinoza](Baruch%20Spinoza/) | 1632-11-24 | 1677-02-21 | 7 |
+| [Francis Bacon](Francis%20Bacon/) | 1561-01-22 | 1626-04-09 | 1 |
+| [Jean le Rond d’Alembert](Jean%20le%20Rond%20d%E2%80%99Alembert/) | 1717-11-16 | 1783-10-29 | 4 |
+| [Joseph A. Schumpeter](Joseph%20A.%20Schumpeter/) | 1883-02-08 | 1950-01-08 | 7 |
+| [Karl Marx](Karl%20Marx/) | 1818-05-05 | 1883-03-14 | 23 |
+| [Oswald Spengler](Oswald%20Spengler/) | 1880-05-29 | 1936-05-08 | 5 |
+| [Søren Kierkegaard](S%C3%B8ren%20Kierkegaard/) | 1813-05-05 | 1855-11-11 | 1 |
+| [Walter Benjamin](Walter%20Benjamin/) | 1892-07-15 | 1940-09-26 | 1 |
+
+[^smith]: Adam Smith’s exact birth date is unknown. His [recorded baptism](https://www.gla.ac.uk/explore/adamsmith300/explorelearn/life/biography/) on 5 June 1723 (Old Style) corresponds to [16 June 1723](https://archives.collections.ed.ac.uk/agents/people/1298) in the Gregorian calendar.

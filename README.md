@@ -1,6 +1,6 @@
 # Ariel Republic of Letters
 
-**230 texts · 475 source notes · 17 author collections · 55 illustrations**
+**273 texts · 518 source notes · 17 author collections · 55 illustrations**
 
 A bilingual library of selected writings with Chinese translations. Browse by author below or use the [machine-readable catalogue](catalogue.jsonl) to work with the texts. Each chapter or independent piece has its own Markdown file. Where several notes cover one chapter, the text runs in source order with the notes collected at the end. Individual excerpts remain selections.
 
@@ -8,7 +8,7 @@ A bilingual library of selected writings with Chinese translations. Browse by au
 
 ## [Genius](Genius/)
 
-Lifetime achievement selections · 226 texts · 467 source notes
+Lifetime achievement selections · 269 texts · 510 source notes
 
 ### [Philosophers](Genius/Philosophers/)
 
@@ -30,7 +30,7 @@ Lifetime achievement selections · 226 texts · 467 source notes
 | Collection | Died | Texts |
 | :--- | ---: | ---: |
 | [Friedrich Nietzsche](Genius/Belletrists/Friedrich%20Nietzsche/) | 1900 | 30 |
-| [Johann Wolfgang von Goethe](Genius/Belletrists/Goethe/) | 1832 | 6 |
+| [Johann Wolfgang von Goethe](Genius/Belletrists/Goethe/) | 1832 | 49 |
 | [Jean-Jacques Rousseau](Genius/Belletrists/Jean-Jacques%20Rousseau/) | 1778 | 12 |
 | [Michel de Montaigne](Genius/Belletrists/Michel%20de%20Montaigne/) | 1592 | 30 |
 | [Plutarch](Genius/Belletrists/Plutarch/) | c. 120 | 60 |

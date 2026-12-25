@@ -2,6 +2,19 @@
 
 [Genius](../../) / [Belletrists](../) · 22 texts · 37 source notes · [Full catalogue](../../../)
 
+## Ranch Life and the Hunting-Trail
+
+- [The Home Ranch（牧場本部）](Ranch%20Life%20and%20the%20Hunting-Trail/The%20Home%20Ranch/001%20The%20Home%20Ranch.md)
+- [Frontier Types（邊疆人物）](Ranch%20Life%20and%20the%20Hunting-Trail/Frontier%20Types/001%20Frontier%20Types.md)
+- [Sheriff’s Work on a Ranch（牧場上的警長差事）](Ranch%20Life%20and%20the%20Hunting-Trail/Sheriff%E2%80%99s%20Work%20on%20a%20Ranch/001%20Sheriff%E2%80%99s%20Work%20on%20a%20Ranch.md)
+
+## Outdoor Pastimes of an American Hunter
+
+- [Wilderness Reserves; The Yellowstone Park（荒野保護區與黃石國家公園）](Outdoor%20Pastimes%20of%20an%20American%20Hunter/Wilderness%20Reserves%3B%20The%20Yellowstone%20Park/001%20Wilderness%20Reserves%3B%20The%20Yellowstone%20Park.md)
+- [Books on Big Game（談狩獵大獸的書）](Outdoor%20Pastimes%20of%20an%20American%20Hunter/001%20Books%20on%20Big%20Game.md)
+- [At Home（在家）](Outdoor%20Pastimes%20of%20an%20American%20Hunter/002%20At%20Home.md)
+- [Small Country Neighbors（鄉間的小鄰居）](Outdoor%20Pastimes%20of%20an%20American%20Hunter/Small%20Country%20Neighbors/001%20Small%20Country%20Neighbors.md)
+
 ## History as Literature and Other Essays
 
 - [History as Literature（作為文學的歷史）](History%20as%20Literature%20and%20Other%20Essays/History%20as%20Literature/001%20History%20as%20Literature.md)
@@ -25,16 +38,3 @@
 ## Theodore Roosevelt’s Letters to His Children
 
 - [Tom Quartz and Jack（湯姆・夸茲與傑克）](Theodore%20Roosevelt%E2%80%99s%20Letters%20to%20His%20Children/001%20Tom%20Quartz%20and%20Jack.md)
-
-## Outdoor Pastimes of an American Hunter
-
-- [Wilderness Reserves; The Yellowstone Park（荒野保護區與黃石國家公園）](Outdoor%20Pastimes%20of%20an%20American%20Hunter/Wilderness%20Reserves%3B%20The%20Yellowstone%20Park/001%20Wilderness%20Reserves%3B%20The%20Yellowstone%20Park.md)
-- [Books on Big Game（談狩獵大獸的書）](Outdoor%20Pastimes%20of%20an%20American%20Hunter/001%20Books%20on%20Big%20Game.md)
-- [At Home（在家）](Outdoor%20Pastimes%20of%20an%20American%20Hunter/002%20At%20Home.md)
-- [Small Country Neighbors（鄉間的小鄰居）](Outdoor%20Pastimes%20of%20an%20American%20Hunter/Small%20Country%20Neighbors/001%20Small%20Country%20Neighbors.md)
-
-## Ranch Life and the Hunting-Trail
-
-- [The Home Ranch（牧場本部）](Ranch%20Life%20and%20the%20Hunting-Trail/The%20Home%20Ranch/001%20The%20Home%20Ranch.md)
-- [Frontier Types（邊疆人物）](Ranch%20Life%20and%20the%20Hunting-Trail/Frontier%20Types/001%20Frontier%20Types.md)
-- [Sheriff’s Work on a Ranch（牧場上的警長差事）](Ranch%20Life%20and%20the%20Hunting-Trail/Sheriff%E2%80%99s%20Work%20on%20a%20Ranch/001%20Sheriff%E2%80%99s%20Work%20on%20a%20Ranch.md)

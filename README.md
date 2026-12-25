@@ -48,7 +48,11 @@ Intellectuals · 4 texts · 8 source notes
 
 ## Reading the collection
 
-This edition includes notes from author collections whose authors had been dead for at least 70 years on 25 December 2026. This is a selection criterion. The dates of translations and editions may differ from those of the original works. The corpus carries no blanket license for reuse.
+Each category lists authors by birth date. Each author’s reading list follows the order of first publication, with chapters in the order of the source edition.
+
+各類作者依出生日期先後排列。每位作者的作品依首次發表時間排序，同一本書的章節則依原書目次排列。
+
+The dates of translations and editions may differ from those of the original works. The corpus carries no blanket license for reuse.
 
 The collection name locates a text. The byline records its attribution. The catalogue identifies Pseudo-Plutarch, contributions by Jean Baptiste de La Chapelle, joint work by Marx and Engels, and the provisional attribution of one chapter to Moses Hess.
 

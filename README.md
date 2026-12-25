@@ -1,6 +1,6 @@
 # Ariel Republic of Letters
 
-**273 texts · 518 source notes · 17 author collections · 55 illustrations**
+**275 texts · 520 source notes · 17 author collections · 55 illustrations**
 
 A bilingual library of selected writings with Chinese translations. Browse by author below or use the [machine-readable catalogue](catalogue.jsonl) to work with the texts. Each chapter or independent piece has its own Markdown file. Where several notes cover one chapter, the text runs in source order with the notes collected at the end. Individual excerpts remain selections.
 
@@ -8,7 +8,7 @@ A bilingual library of selected writings with Chinese translations. Browse by au
 
 ## [Genius](Genius/)
 
-Lifetime achievement selections · 269 texts · 510 source notes
+Lifetime achievement selections · 271 texts · 512 source notes
 
 ### [Philosophers](Genius/Philosophers/)
 
@@ -32,7 +32,7 @@ Lifetime achievement selections · 269 texts · 510 source notes
 | [Plutarch](Genius/Belletrists/Plutarch/) | c. 45 CE | c. 120 CE | 60 |
 | [Michel de Montaigne](Genius/Belletrists/Michel%20de%20Montaigne/) | 1533-02-28 | 1592-09-13 | 30 |
 | [Jean-Jacques Rousseau](Genius/Belletrists/Jean-Jacques%20Rousseau/) | 1712-06-28 | 1778-07-02 | 12 |
-| [Johann Wolfgang von Goethe](Genius/Belletrists/Goethe/) | 1749-08-28 | 1832-03-22 | 49 |
+| [Johann Wolfgang von Goethe](Genius/Belletrists/Goethe/) | 1749-08-28 | 1832-03-22 | 51 |
 | [Friedrich Nietzsche](Genius/Belletrists/Friedrich%20Nietzsche/) | 1844-10-15 | 1900-08-25 | 30 |
 | [Theodore Roosevelt](Genius/Belletrists/Theodore%20Roosevelt/) | 1858-10-27 | 1919-01-06 | 22 |
 
@@ -54,7 +54,7 @@ Each category lists authors by birth date. Each author’s reading list follows 
 
 The dates of translations and editions may differ from those of the original works. The corpus carries no blanket license for reuse.
 
-The collection name locates a text. The byline records its attribution. The catalogue identifies Pseudo-Plutarch, contributions by Jean Baptiste de La Chapelle, joint work by Marx and Engels, and the provisional attribution of one chapter to Moses Hess.
+The collection name locates a text. The byline records its attribution. Johann Peter Eckermann’s account of his conversation with Goethe appears in the Goethe collection under Eckermann’s name. The catalogue identifies Pseudo-Plutarch, contributions by Jean Baptiste de La Chapelle, joint work by Marx and Engels, and the provisional attribution of one chapter to Moses Hess.
 
 ## Working with the corpus
 

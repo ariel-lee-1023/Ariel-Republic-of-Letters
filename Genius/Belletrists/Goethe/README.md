@@ -1,10 +1,14 @@
 # Goethe
 
-[Genius](../../) / [Belletrists](../) · 49 texts · 50 source notes · [Full catalogue](../../../)
+[Genius](../../) / [Belletrists](../) · 51 texts · 52 source notes · [Full catalogue](../../../)
 
 ## Unterhaltungen deutscher Ausgewanderten
 
 - [III. Unterhaltungen deutscher Ausgewanderten.（三、德意志流亡者閒談）](Unterhaltungen%20deutscher%20Ausgewanderten/001%20III.%20Unterhaltungen%20deutscher%20Ausgewanderten.md)
+
+## Litterarischer Sanscülottismus（文壇上的無套褲漢主義）
+
+- Die Horen · 1795 · 5. Stück, III · S. 50–56 · [Die deutschen Schriftsteller hinterließen ihren Nachfolgern eine unsichtbare Schule（德意志的作家給後人留下了一所看不見的學校）](Litterarischer%20Sansc%C3%BClottismus/001%20Die%20deutschen%20Schriftsteller%20hinterlie%C3%9Fen%20ihren%20Nachfolgern%20eine%20unsichtbare%20Schule.md)
 
 ## Maximen und Reflexionen（格言與反思）
 
@@ -108,3 +112,7 @@
 - S. 654 · [Im Denken rücken Ursache und Wirkung zu nahe zusammen（人把因果放在一起想就以為兩者近在咫尺）](Maximen%20und%20Reflexionen/%C3%9Cber%20Natur%20und%20Naturwissenschaft/008%20Im%20Denken%20r%C3%BCcken%20Ursache%20und%20Wirkung%20zu%20nahe%20zusammen.md)
 - S. 656 · [Analogien gleichen einer guten Gesellschaft（好的類比像一群談得來的朋友）](Maximen%20und%20Reflexionen/%C3%9Cber%20Natur%20und%20Naturwissenschaft/009%20Analogien%20gleichen%20einer%20guten%20Gesellschaft.md)
 - S. 658 · [Dem Verstand fällt das Eingeständnis eines Fehlers schwerer als dem Gewissen（理智比良心更不肯認錯）](Maximen%20und%20Reflexionen/%C3%9Cber%20Natur%20und%20Naturwissenschaft/010%20Dem%20Verstand%20f%C3%A4llt%20das%20Eingest%C3%A4ndnis%20eines%20Fehlers%20schwerer%20als%20dem%20Gewissen.md)
+
+## Gespräche mit Goethe in den letzten Jahren seines Lebens（歌德談話錄）
+
+- Johann Peter Eckermann · Dritter Teil (1848) · 23. Oktober 1828 · [Von den vielen Residenzen aus verbreitete sich die Kultur über ganz Deutschland（德意志的文化從各邦都城傳遍全境）](Gespr%C3%A4che%20mit%20Goethe%20in%20den%20letzten%20Jahren%20seines%20Lebens/001%20Von%20den%20vielen%20Residenzen%20aus%20verbreitete%20sich%20die%20Kultur%20%C3%BCber%20ganz%20Deutschland.md)

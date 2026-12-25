@@ -1,10 +1,10 @@
 # Genius
 
-[Ariel’s Republic of Letters](../) · Lifetime achievement selections · 467 notes
+[Ariel Republic of Letters](../) · Lifetime achievement selections · 226 texts · 467 source notes
 
-| Category | Collections | Notes |
+| Category | Collections | Texts |
 | :--- | ---: | ---: |
-| [Philosophers](Philosophers/) | 10 | 131 |
-| [Belletrists](Belletrists/) | 6 | 336 |
+| [Philosophers](Philosophers/) | 10 | 66 |
+| [Belletrists](Belletrists/) | 6 | 160 |
 | [Novelists](Novelists/) | 0 | 0 |
 | [Artists](Artists/) | 0 | 0 |

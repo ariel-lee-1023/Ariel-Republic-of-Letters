@@ -2,4 +2,4 @@
 
 [Talent](../) · [Full catalogue](../../)
 
-No qualifying reading notes in this edition.
+No qualifying texts in this edition.

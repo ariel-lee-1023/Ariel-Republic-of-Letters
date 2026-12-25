@@ -2,6 +2,6 @@
 
 [Talent](../) · [Full catalogue](../../)
 
-| Collection | Died | Notes |
+| Collection | Died | Texts |
 | :--- | ---: | ---: |
-| [Carl L. Becker](Carl%20L.%20Becker/) | 1945 | 8 |
+| [Carl L. Becker](Carl%20L.%20Becker/) | 1945 | 4 |

@@ -1,6 +1,6 @@
 # Ariel Republic of Letters
 
-**275 texts · 520 source notes · 17 author collections · 55 illustrations**
+**303 texts · 600 source notes · 19 author collections · 55 illustrations**
 
 A bilingual library of selected writings with Chinese translations. Browse by author below or use the [machine-readable catalogue](catalogue.jsonl) to work with the texts. Each chapter or independent piece has its own Markdown file. Where several notes cover one chapter, the text runs in source order with the notes collected at the end. Individual excerpts remain selections.
 
@@ -8,7 +8,7 @@ A bilingual library of selected writings with Chinese translations. Browse by au
 
 ## [Genius](Genius/)
 
-Lifetime achievement selections · 271 texts · 512 source notes
+Lifetime achievement selections · 299 texts · 592 source notes
 
 ### [Philosophers](Genius/Philosophers/)
 
@@ -21,6 +21,7 @@ Lifetime achievement selections · 271 texts · 512 source notes
 | [Alexis de Tocqueville](Genius/Philosophers/Alexis%20de%20Tocqueville/) | 1805-07-29 | 1859-04-16 | 6 |
 | [Søren Kierkegaard](Genius/Philosophers/S%C3%B8ren%20Kierkegaard/) | 1813-05-05 | 1855-11-11 | 1 |
 | [Karl Marx](Genius/Philosophers/Karl%20Marx/) | 1818-05-05 | 1883-03-14 | 23 |
+| [Jacob Burckhardt](Genius/Philosophers/Jacob%20Burckhardt/) | 1818-05-25 | 1897-08-08 | 12 |
 | [Oswald Spengler](Genius/Philosophers/Oswald%20Spengler/) | 1880-05-29 | 1936-05-08 | 5 |
 | [Joseph A. Schumpeter](Genius/Philosophers/Joseph%20A.%20Schumpeter/) | 1883-02-08 | 1950-01-08 | 7 |
 | [Walter Benjamin](Genius/Philosophers/Walter%20Benjamin/) | 1892-07-15 | 1940-09-26 | 1 |
@@ -33,6 +34,7 @@ Lifetime achievement selections · 271 texts · 512 source notes
 | [Michel de Montaigne](Genius/Belletrists/Michel%20de%20Montaigne/) | 1533-02-28 | 1592-09-13 | 30 |
 | [Jean-Jacques Rousseau](Genius/Belletrists/Jean-Jacques%20Rousseau/) | 1712-06-28 | 1778-07-02 | 12 |
 | [Johann Wolfgang von Goethe](Genius/Belletrists/Goethe/) | 1749-08-28 | 1832-03-22 | 51 |
+| [Thomas Babington Macaulay](Genius/Belletrists/Thomas%20Babington%20Macaulay/) | 1800-10-25 | 1859-12-28 | 16 |
 | [Friedrich Nietzsche](Genius/Belletrists/Friedrich%20Nietzsche/) | 1844-10-15 | 1900-08-25 | 30 |
 | [Theodore Roosevelt](Genius/Belletrists/Theodore%20Roosevelt/) | 1858-10-27 | 1919-01-06 | 22 |
 

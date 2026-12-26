@@ -11,6 +11,7 @@
 | [Alexis de Tocqueville](Alexis%20de%20Tocqueville/) | 1805-07-29 | 1859-04-16 | 6 |
 | [Søren Kierkegaard](S%C3%B8ren%20Kierkegaard/) | 1813-05-05 | 1855-11-11 | 1 |
 | [Karl Marx](Karl%20Marx/) | 1818-05-05 | 1883-03-14 | 23 |
+| [Jacob Burckhardt](Jacob%20Burckhardt/) | 1818-05-25 | 1897-08-08 | 12 |
 | [Oswald Spengler](Oswald%20Spengler/) | 1880-05-29 | 1936-05-08 | 5 |
 | [Joseph A. Schumpeter](Joseph%20A.%20Schumpeter/) | 1883-02-08 | 1950-01-08 | 7 |
 | [Walter Benjamin](Walter%20Benjamin/) | 1892-07-15 | 1940-09-26 | 1 |

@@ -1,6 +1,6 @@
 # Ariel Republic of Letters
 
-**303 texts · 600 source notes · 19 author collections · 55 illustrations**
+**309 texts · 619 source notes · 19 author collections · 55 illustrations**
 
 A bilingual library of selected writings with Chinese translations. Browse by author below or use the [machine-readable catalogue](catalogue.jsonl) to work with the texts. Each chapter or independent piece has its own Markdown file. Where several notes cover one chapter, the text runs in source order with the notes collected at the end. Individual excerpts remain selections.
 
@@ -8,7 +8,7 @@ A bilingual library of selected writings with Chinese translations. Browse by au
 
 ## [Genius](Genius/)
 
-Lifetime achievement selections · 299 texts · 592 source notes
+Lifetime achievement selections · 305 texts · 611 source notes
 
 ### [Philosophers](Genius/Philosophers/)
 
@@ -19,7 +19,7 @@ Lifetime achievement selections · 299 texts · 592 source notes
 | [Jean le Rond d’Alembert](Genius/Philosophers/Jean%20le%20Rond%20d%E2%80%99Alembert/) | 1717-11-16 | 1783-10-29 | 4 |
 | [Adam Smith](Genius/Philosophers/Adam%20Smith/) | 1723[^smith] | 1790-07-17 | 11 |
 | [Alexis de Tocqueville](Genius/Philosophers/Alexis%20de%20Tocqueville/) | 1805-07-29 | 1859-04-16 | 6 |
-| [Søren Kierkegaard](Genius/Philosophers/S%C3%B8ren%20Kierkegaard/) | 1813-05-05 | 1855-11-11 | 1 |
+| [Søren Kierkegaard](Genius/Philosophers/S%C3%B8ren%20Kierkegaard/) | 1813-05-05 | 1855-11-11 | 7 |
 | [Karl Marx](Genius/Philosophers/Karl%20Marx/) | 1818-05-05 | 1883-03-14 | 23 |
 | [Jacob Burckhardt](Genius/Philosophers/Jacob%20Burckhardt/) | 1818-05-25 | 1897-08-08 | 12 |
 | [Oswald Spengler](Genius/Philosophers/Oswald%20Spengler/) | 1880-05-29 | 1936-05-08 | 5 |

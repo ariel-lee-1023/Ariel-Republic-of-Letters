@@ -1,6 +1,6 @@
 # Ariel Republic of Letters
 
-**309 texts · 619 source notes · 19 author collections · 55 illustrations**
+**319 texts · 669 source notes · 20 author collections · 55 illustrations**
 
 A bilingual library of selected writings with Chinese translations. Browse by author below or use the [machine-readable catalogue](catalogue.jsonl) to work with the texts. Each chapter or independent piece has its own Markdown file. Where several notes cover one chapter, the text runs in source order with the notes collected at the end. Individual excerpts remain selections.
 
@@ -8,7 +8,7 @@ A bilingual library of selected writings with Chinese translations. Browse by au
 
 ## [Genius](Genius/)
 
-Lifetime achievement selections · 305 texts · 611 source notes
+Lifetime achievement selections · 315 texts · 661 source notes
 
 ### [Philosophers](Genius/Philosophers/)
 
@@ -18,6 +18,7 @@ Lifetime achievement selections · 305 texts · 611 source notes
 | [Baruch Spinoza](Genius/Philosophers/Baruch%20Spinoza/) | 1632-11-24 | 1677-02-21 | 7 |
 | [Jean le Rond d’Alembert](Genius/Philosophers/Jean%20le%20Rond%20d%E2%80%99Alembert/) | 1717-11-16 | 1783-10-29 | 4 |
 | [Adam Smith](Genius/Philosophers/Adam%20Smith/) | 1723[^smith] | 1790-07-17 | 11 |
+| [Edmund Burke](Genius/Philosophers/Edmund%20Burke/) | 1730-01-12[^burke] | 1797-07-09 | 10 |
 | [Alexis de Tocqueville](Genius/Philosophers/Alexis%20de%20Tocqueville/) | 1805-07-29 | 1859-04-16 | 6 |
 | [Søren Kierkegaard](Genius/Philosophers/S%C3%B8ren%20Kierkegaard/) | 1813-05-05 | 1855-11-11 | 7 |
 | [Karl Marx](Genius/Philosophers/Karl%20Marx/) | 1818-05-05 | 1883-03-14 | 23 |
@@ -79,3 +80,5 @@ with Path("catalogue.jsonl").open(encoding="utf-8") as catalogue:
 ```
 
 [^smith]: Adam Smith’s exact birth date is unknown. His [recorded baptism](https://www.gla.ac.uk/explore/adamsmith300/explorelearn/life/biography/) on 5 June 1723 (Old Style) corresponds to [16 June 1723](https://archives.collections.ed.ac.uk/agents/people/1298) in the Gregorian calendar.
+
+[^burke]: The [Dictionary of Irish Biography](https://www.dib.ie/index.php/biography/burke-edmund-a1155) and the [Cambridge chronology](https://assets.cambridge.org/97811070/05594/frontmatter/9781107005594_frontmatter.pdf#page=23) give 12 January 1730 (1 January, Old Style). The [Oxford Dictionary of National Biography](https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/579708503) also records the traditional birth year of 1729.

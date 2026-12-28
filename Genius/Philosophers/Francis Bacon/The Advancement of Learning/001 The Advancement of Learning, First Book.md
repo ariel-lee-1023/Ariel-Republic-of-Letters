@@ -1,8 +1,10 @@
 # The Advancement of Learning, First Book（《學術的進展》第一卷）
 
-Francis Bacon · First published in 1605 · Henry Morley, ed. · Cassell & Company, 1893 · [Project Gutenberg eBook #5500](https://www.gutenberg.org/cache/epub/5500/pg5500-images.html)
+By Francis Bacon（法蘭西斯・培根）
 
-法蘭西斯・培根 · 1605 年初刊 · 亨利・莫利編 · 卡塞爾公司 1893 年版 · [Project Gutenberg 電子書第 5500 號](https://www.gutenberg.org/cache/epub/5500/pg5500-images.html)
+First published in 1605 · Henry Morley, ed. · Cassell & Company, 1893 · [Project Gutenberg eBook #5500](https://www.gutenberg.org/cache/epub/5500/pg5500-images.html)
+
+1605 年初刊 · 亨利・莫利編 · 卡塞爾公司 1893 年版 · [Project Gutenberg 電子書第 5500 號](https://www.gutenberg.org/cache/epub/5500/pg5500-images.html)
 
 ## THE FIRST BOOK OF FRANCIS BACON; OF THE PROFICIENCE AND ADVANCEMENT OF LEARNING, DIVINE AND HUMAN.
 

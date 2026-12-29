@@ -1,6 +1,6 @@
 # Ariel Republic of Letters
 
-**319 texts · 669 source notes · 20 author collections · 55 illustrations**
+**321 texts · 673 source notes · 20 author collections · 55 illustrations**
 
 A bilingual library of selected writings with Chinese translations. Browse by author below or use the [machine-readable catalogue](catalogue.jsonl) to work with the texts. Each chapter or independent piece has its own Markdown file. Where several notes cover one chapter, the text runs in source order with the notes collected at the end. Individual excerpts remain selections.
 
@@ -8,7 +8,7 @@ A bilingual library of selected writings with Chinese translations. Browse by au
 
 ## [Genius](Genius/)
 
-Lifetime achievement selections · 315 texts · 661 source notes
+Lifetime achievement selections · 317 texts · 665 source notes
 
 ### [Philosophers](Genius/Philosophers/)
 
@@ -37,7 +37,7 @@ Lifetime achievement selections · 315 texts · 661 source notes
 | [Johann Wolfgang von Goethe](Genius/Belletrists/Goethe/) | 1749-08-28 | 1832-03-22 | 51 |
 | [Thomas Babington Macaulay](Genius/Belletrists/Thomas%20Babington%20Macaulay/) | 1800-10-25 | 1859-12-28 | 16 |
 | [Friedrich Nietzsche](Genius/Belletrists/Friedrich%20Nietzsche/) | 1844-10-15 | 1900-08-25 | 30 |
-| [Theodore Roosevelt](Genius/Belletrists/Theodore%20Roosevelt/) | 1858-10-27 | 1919-01-06 | 22 |
+| [Theodore Roosevelt](Genius/Belletrists/Theodore%20Roosevelt/) | 1858-10-27 | 1919-01-06 | 24 |
 
 ## [Talent](Talent/)
 

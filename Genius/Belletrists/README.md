@@ -10,4 +10,4 @@
 | [Johann Wolfgang von Goethe](Goethe/) | 1749-08-28 | 1832-03-22 | 51 |
 | [Thomas Babington Macaulay](Thomas%20Babington%20Macaulay/) | 1800-10-25 | 1859-12-28 | 16 |
 | [Friedrich Nietzsche](Friedrich%20Nietzsche/) | 1844-10-15 | 1900-08-25 | 30 |
-| [Theodore Roosevelt](Theodore%20Roosevelt/) | 1858-10-27 | 1919-01-06 | 22 |
+| [Theodore Roosevelt](Theodore%20Roosevelt/) | 1858-10-27 | 1919-01-06 | 24 |

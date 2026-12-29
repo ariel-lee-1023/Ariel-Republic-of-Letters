@@ -1,12 +1,16 @@
 # Theodore Roosevelt
 
-[Genius](../../) / [Belletrists](../) · 22 texts · 37 source notes · [Full catalogue](../../../)
+[Genius](../../) / [Belletrists](../) · 24 texts · 41 source notes · [Full catalogue](../../../)
 
 ## Ranch Life and the Hunting-Trail
 
 - [The Home Ranch（牧場本部）](Ranch%20Life%20and%20the%20Hunting-Trail/The%20Home%20Ranch/001%20The%20Home%20Ranch.md)
 - [Frontier Types（邊疆人物）](Ranch%20Life%20and%20the%20Hunting-Trail/Frontier%20Types/001%20Frontier%20Types.md)
 - [Sheriff’s Work on a Ranch（牧場上的警長差事）](Ranch%20Life%20and%20the%20Hunting-Trail/Sheriff%E2%80%99s%20Work%20on%20a%20Ranch/001%20Sheriff%E2%80%99s%20Work%20on%20a%20Ranch.md)
+
+## The Strenuous Life: Essays and Addresses
+
+- [Expansion and Peace（擴張與和平）](The%20Strenuous%20Life%20Essays%20and%20Addresses/001%20Expansion%20and%20Peace.md)
 
 ## Outdoor Pastimes of an American Hunter
 
@@ -34,6 +38,7 @@
 - [Practical Politics（從政實務）](Theodore%20Roosevelt%20An%20Autobiography/Practical%20Politics/001%20Practical%20Politics.md)
 - [In Cowboy Land（牛仔之鄉）](Theodore%20Roosevelt%20An%20Autobiography/In%20Cowboy%20Land/001%20In%20Cowboy%20Land.md)
 - [Outdoors and Indoors（戶外與室內）](Theodore%20Roosevelt%20An%20Autobiography/Outdoors%20and%20Indoors/001%20Outdoors%20and%20Indoors.md)
+- [X. The Presidency; Making an Old Party Progressive（總統職位與老政黨的革新）](Theodore%20Roosevelt%20An%20Autobiography/X.%20The%20Presidency%3B%20Making%20an%20Old%20Party%20Progressive/001%20X.%20The%20Presidency%3B%20Making%20an%20Old%20Party%20Progressive.md)
 
 ## Theodore Roosevelt’s Letters to His Children
 

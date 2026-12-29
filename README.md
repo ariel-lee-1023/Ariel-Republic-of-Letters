@@ -1,6 +1,6 @@
 # Ariel Republic of Letters
 
-**351 texts · 721 source notes · 20 author collections · 55 illustrations**
+**363 texts · 733 source notes · 21 author collections · 55 illustrations**
 
 A bilingual library of selected writings with Chinese translations. Browse by author below or use the [machine-readable catalogue](catalogue.jsonl) to work with the texts. Each chapter or independent piece has its own Markdown file. Where several notes cover one chapter, the text runs in source order with the notes collected at the end. Individual excerpts remain selections.
 
@@ -8,7 +8,7 @@ A bilingual library of selected writings with Chinese translations. Browse by au
 
 ## [Genius](Genius/)
 
-Lifetime achievement selections · 347 texts · 713 source notes
+Lifetime achievement selections · 359 texts · 725 source notes
 
 ### [Philosophers](Genius/Philosophers/)
 
@@ -38,6 +38,7 @@ Lifetime achievement selections · 347 texts · 713 source notes
 | [Thomas Babington Macaulay](Genius/Belletrists/Thomas%20Babington%20Macaulay/) | 1800-10-25 | 1859-12-28 | 16 |
 | [Friedrich Nietzsche](Genius/Belletrists/Friedrich%20Nietzsche/) | 1844-10-15 | 1900-08-25 | 30 |
 | [Theodore Roosevelt](Genius/Belletrists/Theodore%20Roosevelt/) | 1858-10-27 | 1919-01-06 | 24 |
+| [Ze’ev Jabotinsky](Genius/Belletrists/Ze%E2%80%99ev%20Jabotinsky/) | 1880-10-17[^jabotinsky] | 1940-08-04 | 12 |
 
 ## [Talent](Talent/)
 
@@ -82,3 +83,5 @@ with Path("catalogue.jsonl").open(encoding="utf-8") as catalogue:
 [^smith]: Adam Smith’s exact birth date is unknown. His [recorded baptism](https://www.gla.ac.uk/explore/adamsmith300/explorelearn/life/biography/) on 5 June 1723 (Old Style) corresponds to [16 June 1723](https://archives.collections.ed.ac.uk/agents/people/1298) in the Gregorian calendar.
 
 [^burke]: The [Dictionary of Irish Biography](https://www.dib.ie/index.php/biography/burke-edmund-a1155) and the [Cambridge chronology](https://assets.cambridge.org/97811070/05594/frontmatter/9781107005594_frontmatter.pdf#page=23) give 12 January 1730 (1 January, Old Style). The [Oxford Dictionary of National Biography](https://academic.oup.com/oxford-dictionary-of-national-biography/reference/63486/reference-article-abstract/579708503) also records the traditional birth year of 1729.
+
+[^jabotinsky]: The [Jabotinsky Institute](https://en.jabotinsky.org/zeev-jabotinsky/biography/) gives 17 October 1880. The [Knesset](https://main.knesset.gov.il/About/Lexicon/pages/jabotinsky.aspx) gives 18 October.

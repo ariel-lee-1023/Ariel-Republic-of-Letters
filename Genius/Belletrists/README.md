@@ -11,3 +11,6 @@
 | [Thomas Babington Macaulay](Thomas%20Babington%20Macaulay/) | 1800-10-25 | 1859-12-28 | 16 |
 | [Friedrich Nietzsche](Friedrich%20Nietzsche/) | 1844-10-15 | 1900-08-25 | 30 |
 | [Theodore Roosevelt](Theodore%20Roosevelt/) | 1858-10-27 | 1919-01-06 | 24 |
+| [Ze’ev Jabotinsky](Ze%E2%80%99ev%20Jabotinsky/) | 1880-10-17[^jabotinsky] | 1940-08-04 | 12 |
+
+[^jabotinsky]: The [Jabotinsky Institute](https://en.jabotinsky.org/zeev-jabotinsky/biography/) gives 17 October 1880. The [Knesset](https://main.knesset.gov.il/About/Lexicon/pages/jabotinsky.aspx) gives 18 October.

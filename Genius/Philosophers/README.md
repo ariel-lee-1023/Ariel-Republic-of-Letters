@@ -9,7 +9,7 @@
 | [Jean le Rond d’Alembert](Jean%20le%20Rond%20d%E2%80%99Alembert/) | 1717-11-16 | 1783-10-29 | 4 |
 | [Adam Smith](Adam%20Smith/) | 1723[^smith] | 1790-07-17 | 11 |
 | [Edmund Burke](Edmund%20Burke/) | 1730-01-12[^burke] | 1797-07-09 | 10 |
-| [Alexis de Tocqueville](Alexis%20de%20Tocqueville/) | 1805-07-29 | 1859-04-16 | 16 |
+| [Alexis de Tocqueville](Alexis%20de%20Tocqueville/) | 1805-07-29 | 1859-04-16 | 26 |
 | [Søren Kierkegaard](S%C3%B8ren%20Kierkegaard/) | 1813-05-05 | 1855-11-11 | 7 |
 | [Karl Marx](Karl%20Marx/) | 1818-05-05 | 1883-03-14 | 23 |
 | [Jacob Burckhardt](Jacob%20Burckhardt/) | 1818-05-25 | 1897-08-08 | 12 |

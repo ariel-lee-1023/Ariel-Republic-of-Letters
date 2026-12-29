@@ -1,16 +1,23 @@
 # Alexis de Tocqueville
 
-[Genius](../../) / [Philosophers](../) · 16 texts · 22 source notes · [Full catalogue](../../../)
+[Genius](../../) / [Philosophers](../) · 26 texts · 37 source notes · [Full catalogue](../../../)
 
 ## Democracy in America
 
 - [Book One · Chapter V: Necessity of Examining the Condition of the States Before That of the Union at Large（為什麼考察聯邦全局之前必須先考察各州的情形）](Democracy%20in%20America/001%20Book%20One%20-%20Chapter%20V%20-%20Necessity%20of%20Examining%20the%20Condition%20of%20the%20States%20Before%20That%20of%20the%20Union%20at%20Large.md)
 - [Book One · Chapter VI: Judicial Power in the United States（美國的司法權）](Democracy%20in%20America/002%20Book%20One%20-%20Chapter%20VI%20-%20Judicial%20Power%20in%20the%20United%20States.md)
+- [Book One · Chapter VIII: The Federal Constitution（聯邦憲法）](Democracy%20in%20America/003%20Book%20One%20-%20Chapter%20VIII%20-%20The%20Federal%20Constitution.md)
 - [Book One · Chapter X: Parties in the United States（美國的政黨）](Democracy%20in%20America/003%20Book%20One%20-%20Chapter%20X%20-%20Parties%20in%20the%20United%20States.md)
+- [Book One · Chapter XV: Unlimited Power of Majority, and Its Consequences（多數人的無限權力及其後果）](Democracy%20in%20America/005%20Book%20One%20-%20Chapter%20XV%20-%20Unlimited%20Power%20of%20Majority%2C%20and%20Its%20Consequences.md)
 - [Book One · Chapter XVI: Causes Mitigating Tyranny in the United States（美國抑制暴政的因素）](Democracy%20in%20America/004%20Book%20One%20-%20Chapter%20XVI%20-%20Causes%20Mitigating%20Tyranny%20in%20the%20United%20States.md)
 - [Book Two · Section I · Chapter II: Of the Principal Source of Belief Among Democratic Nations（民主國家信念的主要來源）](Democracy%20in%20America/005%20Book%20Two%20-%20Section%20I%20-%20Chapter%20II%20-%20Of%20the%20Principal%20Source%20of%20Belief%20Among%20Democratic%20Nations.md)
 - [Book Two · Section I · Chapter XX: Characteristics of Historians in Democratic Ages（民主時代史家的特點）](Democracy%20in%20America/006%20Book%20Two%20-%20Section%20I%20-%20Chapter%20XX%20-%20Characteristics%20of%20Historians%20in%20Democratic%20Ages.md)
 - [Book Two · Section 2 · Chapter V: Of the Use Which the Americans Make of Public Associations in Civil Life（美國人如何在民間生活中運用結社）](Democracy%20in%20America/007%20Book%20Two%20-%20Section%202%20-%20Chapter%20V%20-%20Of%20the%20Use%20Which%20the%20Americans%20Make%20of%20Public%20Associations%20in%20Civil%20Life.md)
+- [Book Two · Section 2 · Chapter VI: Of the Relation Between Public Associations and Newspapers（結社與報紙的關係）](Democracy%20in%20America/010%20Book%20Two%20-%20Section%202%20-%20Chapter%20VI%20-%20Of%20the%20Relation%20Between%20Public%20Associations%20and%20Newspapers.md)
+- [Book Three · Chapter XIX: Why So Many Ambitious Men and So Little Lofty Ambition Are to Be Found in the United States（為什麼美國有那麼多人想出人頭地，卻少有人胸懷大志）](Democracy%20in%20America/011%20Book%20Three%20-%20Chapter%20XIX%20-%20Why%20So%20Many%20Ambitious%20Men%20and%20So%20Little%20Lofty%20Ambition%20Are%20to%20Be%20Found%20in%20the%20United%20States.md)
+- [Book Three · Chapter XX: The Trade of Place-Hunting in Certain Democratic Countries（某些民主國家以求官為業的風氣）](Democracy%20in%20America/012%20Book%20Three%20-%20Chapter%20XX%20-%20The%20Trade%20of%20Place-Hunting%20in%20Certain%20Democratic%20Countries.md)
+- [Book Three · Chapter XXI: Why Great Revolutions Will Become More Rare（為什麼大革命將愈來愈少）](Democracy%20in%20America/013%20Book%20Three%20-%20Chapter%20XXI%20-%20Why%20Great%20Revolutions%20Will%20Become%20More%20Rare.md)
+- [Book Three · Chapter XXII: Why Democratic Nations Are Naturally Desirous of Peace, and Democratic Armies of War（為什麼民主國家的人民天性愛好和平，軍隊卻天性愛好戰爭）](Democracy%20in%20America/014%20Book%20Three%20-%20Chapter%20XXII%20-%20Why%20Democratic%20Nations%20Are%20Naturally%20Desirous%20of%20Peace%2C%20and%20Democratic%20Armies%20of%20War.md)
 - [Book Four · Chapter VI: What Sort of Despotism Democratic Nations Have to Fear（民主國家應當提防哪一種專制）](Democracy%20in%20America/008%20Book%20Four%20-%20Chapter%20VI%20-%20What%20Sort%20of%20Despotism%20Democratic%20Nations%20Have%20to%20Fear.md)
 
 ## The Ancien Régime and the French Revolution
@@ -22,4 +29,10 @@
 - [Book Two · Chapter 12 · How the Condition of the French Peasant was Sometimes Worse in the Eighteenth Century than it Had been in the Thirteenth despite the Progress of Civilization](The%20Ancien%20R%C3%A9gime%20and%20the%20French%20Revolution/Chapter%2012/001%20CHAPTER%2012%20How%20the%20Condition%20of%20the%20French%20Peasant%20was%20Sometimes%20Worse%20in%20the%20Eighteenth%20Century%20than%20it%20Had%20been%20in.md)
 - [Book Three · Chapter 1 · The French Turned Away from the Society They Could Not Reform to Live in an Ideal City of the Imagination（法國人無力改革眼前的社會便漸漸住進了想像中的理想城）](The%20Ancien%20R%C3%A9gime%20and%20the%20French%20Revolution/002%20The%20French%20Turned%20Away%20from%20the%20Society%20They%20Could%20Not%20Reform%20to%20Live%20in%20an%20Ideal%20City%20of%20the%20Imagination.md)
 - [Book Three · Chapter 3 · The French Wanted Reform Long Before They Wanted to Govern Themselves（法國人渴望改革遠早於渴望自己當家）](The%20Ancien%20R%C3%A9gime%20and%20the%20French%20Revolution/003%20The%20French%20Wanted%20Reform%20Long%20Before%20They%20Wanted%20to%20Govern%20Themselves.md)
+- [Book Three · CHAPTER 4 That Louis XVI’s Reign Was the Most Prosperous Period of the Old Monarchy and How That Very Prosperity Hastened the Revolution（路易十六在位時是舊王朝最繁榮的時期，這番繁榮又如何加速了革命）](The%20Ancien%20R%C3%A9gime%20and%20the%20French%20Revolution/006%20Book%20Three%20-%20Chapter%204%20-%20That%20Louis%20XVI%E2%80%99s%20Reign%20Was%20the%20Most%20Prosperous%20Period%20of%20the%20Old%20Monarchy%20and%20How%20That%20Very%20Prosperity%20Hastened%20the%20Revolution.md)
+- [Book Three · CHAPTER 7 How a Great Administrative Revolution Had Preceded the Political Revolution and the Consequences That This Had（政治革命之前如何先有一場行政大變革，又造成了什麼後果）](The%20Ancien%20R%C3%A9gime%20and%20the%20French%20Revolution/007%20Book%20Three%20-%20Chapter%207%20-%20How%20a%20Great%20Administrative%20Revolution%20Had%20Preceded%20the%20Political%20Revolution%20and%20the%20Consequences%20That%20This%20Had.md)
 - [Book Three · Chapter 8 · How the Revolution Sprang Inevitably from what Preceded it](The%20Ancien%20R%C3%A9gime%20and%20the%20French%20Revolution/Chapter%208/001%20CHAPTER%208%20How%20the%20Revolution%20Sprang%20Inevitably%20from%20what%20Preceded%20it.md)
+
+## Recollections of Alexis de Tocqueville
+
+- [Part the Second · Chapter XI. The Committee for the Constitution.（制憲委員會）](Recollections%20of%20Alexis%20de%20Tocqueville/001%20Part%20the%20Second%20-%20Chapter%20XI%20-%20The%20Committee%20for%20the%20Constitution.md)

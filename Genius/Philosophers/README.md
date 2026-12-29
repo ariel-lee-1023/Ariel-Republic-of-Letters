@@ -15,7 +15,7 @@
 | [Jacob Burckhardt](Jacob%20Burckhardt/) | 1818-05-25 | 1897-08-08 | 12 |
 | [Oswald Spengler](Oswald%20Spengler/) | 1880-05-29 | 1936-05-08 | 5 |
 | [Joseph A. Schumpeter](Joseph%20A.%20Schumpeter/) | 1883-02-08 | 1950-01-08 | 7 |
-| [Walter Benjamin](Walter%20Benjamin/) | 1892-07-15 | 1940-09-26 | 1 |
+| [Walter Benjamin](Walter%20Benjamin/) | 1892-07-15 | 1940-09-26 | 3 |
 
 [^smith]: Adam Smith’s exact birth date is unknown. His [recorded baptism](https://www.gla.ac.uk/explore/adamsmith300/explorelearn/life/biography/) on 5 June 1723 (Old Style) corresponds to [16 June 1723](https://archives.collections.ed.ac.uk/agents/people/1298) in the Gregorian calendar.
 

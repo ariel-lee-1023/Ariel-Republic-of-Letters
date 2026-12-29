@@ -1,6 +1,6 @@
 # Ariel Republic of Letters
 
-**363 texts · 733 source notes · 21 author collections · 55 illustrations**
+**369 texts · 740 source notes · 23 author collections · 55 illustrations**
 
 A bilingual library of selected writings with Chinese translations. Browse by author below or use the [machine-readable catalogue](catalogue.jsonl) to work with the texts. Each chapter or independent piece has its own Markdown file. Where several notes cover one chapter, the text runs in source order with the notes collected at the end. Individual excerpts remain selections.
 
@@ -8,7 +8,7 @@ A bilingual library of selected writings with Chinese translations. Browse by au
 
 ## [Genius](Genius/)
 
-Lifetime achievement selections · 359 texts · 725 source notes
+Lifetime achievement selections · 365 texts · 732 source notes
 
 ### [Philosophers](Genius/Philosophers/)
 
@@ -25,7 +25,7 @@ Lifetime achievement selections · 359 texts · 725 source notes
 | [Jacob Burckhardt](Genius/Philosophers/Jacob%20Burckhardt/) | 1818-05-25 | 1897-08-08 | 12 |
 | [Oswald Spengler](Genius/Philosophers/Oswald%20Spengler/) | 1880-05-29 | 1936-05-08 | 5 |
 | [Joseph A. Schumpeter](Genius/Philosophers/Joseph%20A.%20Schumpeter/) | 1883-02-08 | 1950-01-08 | 7 |
-| [Walter Benjamin](Genius/Philosophers/Walter%20Benjamin/) | 1892-07-15 | 1940-09-26 | 1 |
+| [Walter Benjamin](Genius/Philosophers/Walter%20Benjamin/) | 1892-07-15 | 1940-09-26 | 3 |
 
 ### [Belletrists](Genius/Belletrists/)
 
@@ -33,8 +33,10 @@ Lifetime achievement selections · 359 texts · 725 source notes
 | :--- | ---: | ---: | ---: |
 | [Plutarch](Genius/Belletrists/Plutarch/) | c. 45 CE | c. 120 CE | 60 |
 | [Michel de Montaigne](Genius/Belletrists/Michel%20de%20Montaigne/) | 1533-02-28 | 1592-09-13 | 30 |
+| [Joseph Addison](Genius/Belletrists/Joseph%20Addison/) | 1672-05-01 | 1719-06-17 | 2 |
 | [Jean-Jacques Rousseau](Genius/Belletrists/Jean-Jacques%20Rousseau/) | 1712-06-28 | 1778-07-02 | 12 |
 | [Johann Wolfgang von Goethe](Genius/Belletrists/Goethe/) | 1749-08-28 | 1832-03-22 | 51 |
+| [Charles Lamb](Genius/Belletrists/Charles%20Lamb/) | 1775-02-10 | 1834-12-27 | 2 |
 | [Thomas Babington Macaulay](Genius/Belletrists/Thomas%20Babington%20Macaulay/) | 1800-10-25 | 1859-12-28 | 16 |
 | [Friedrich Nietzsche](Genius/Belletrists/Friedrich%20Nietzsche/) | 1844-10-15 | 1900-08-25 | 30 |
 | [Theodore Roosevelt](Genius/Belletrists/Theodore%20Roosevelt/) | 1858-10-27 | 1919-01-06 | 24 |

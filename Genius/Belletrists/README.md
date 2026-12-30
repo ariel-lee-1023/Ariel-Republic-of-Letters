@@ -12,7 +12,7 @@
 | [Charles Lamb](Charles%20Lamb/) | 1775-02-10 | 1834-12-27 | 2 |
 | [Thomas Babington Macaulay](Thomas%20Babington%20Macaulay/) | 1800-10-25 | 1859-12-28 | 16 |
 | [Friedrich Nietzsche](Friedrich%20Nietzsche/) | 1844-10-15 | 1900-08-25 | 30 |
-| [Theodore Roosevelt](Theodore%20Roosevelt/) | 1858-10-27 | 1919-01-06 | 24 |
+| [Theodore Roosevelt](Theodore%20Roosevelt/) | 1858-10-27 | 1919-01-06 | 25 |
 | [Irving Babbitt](Irving%20Babbitt/) | 1865-08-02 | 1933-07-15 | 12 |
 | [Ze’ev Jabotinsky](Ze%E2%80%99ev%20Jabotinsky/) | 1880-10-17[^jabotinsky] | 1940-08-04 | 12 |
 

@@ -1,6 +1,6 @@
 # Theodore Roosevelt
 
-[Genius](../../) / [Belletrists](../) · 24 texts · 41 source notes · [Full catalogue](../../../)
+[Genius](../../) / [Belletrists](../) · 25 texts · 42 source notes · [Full catalogue](../../../)
 
 ## Ranch Life and the Hunting-Trail
 
@@ -39,6 +39,10 @@
 - [In Cowboy Land（牛仔之鄉）](Theodore%20Roosevelt%20An%20Autobiography/In%20Cowboy%20Land/001%20In%20Cowboy%20Land.md)
 - [Outdoors and Indoors（戶外與室內）](Theodore%20Roosevelt%20An%20Autobiography/Outdoors%20and%20Indoors/001%20Outdoors%20and%20Indoors.md)
 - [X. The Presidency; Making an Old Party Progressive（總統職位與老政黨的革新）](Theodore%20Roosevelt%20An%20Autobiography/X.%20The%20Presidency%3B%20Making%20an%20Old%20Party%20Progressive/001%20X.%20The%20Presidency%3B%20Making%20an%20Old%20Party%20Progressive.md)
+
+## The Outlook (November 18, 1914)
+
+- [Two Noteworthy Books on Democracy（兩本值得注意的民主論著）](Two%20Noteworthy%20Books%20on%20Democracy/001%20Two%20Noteworthy%20Books%20on%20Democracy.md)
 
 ## Theodore Roosevelt’s Letters to His Children
 

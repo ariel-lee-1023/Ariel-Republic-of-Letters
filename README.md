@@ -1,6 +1,6 @@
 # Ariel Republic of Letters
 
-**381 texts · 762 source notes · 24 author collections · 56 illustrations**
+**393 texts · 782 source notes · 25 author collections · 56 illustrations**
 
 A bilingual library of selected writings with Chinese translations. Browse by author below or use the [machine-readable catalogue](catalogue.jsonl) to work with the texts. Each chapter or independent piece has its own Markdown file. Where several notes cover one chapter, the text runs in source order with the notes collected at the end. Individual excerpts remain selections.
 
@@ -45,12 +45,13 @@ Lifetime achievement selections · 377 texts · 754 source notes
 
 ## [Talent](Talent/)
 
-Intellectuals · 4 texts · 8 source notes
+Intellectuals · 16 texts · 28 source notes
 
 ### [Historical Interpreters](Talent/Historical%20Interpreters/)
 
 | Collection | Born | Died | Texts |
 | :--- | ---: | ---: | ---: |
+| [Woodrow Wilson](Talent/Historical%20Interpreters/Woodrow%20Wilson/) | 1856-12-28 | 1924-02-03 | 12 |
 | [Carl L. Becker](Talent/Historical%20Interpreters/Carl%20L.%20Becker/) | 1873-09-07 | 1945-04-10 | 4 |
 
 ## Reading the collection

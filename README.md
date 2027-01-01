@@ -8,7 +8,7 @@ A bilingual library of selected writings with Chinese translations. Browse by au
 
 ## [Genius](Genius/)
 
-Lifetime achievement selections · 378 texts · 755 source notes
+Lifetime achievement selections · 390 texts · 775 source notes
 
 ### [Philosophers](Genius/Philosophers/)
 
@@ -23,6 +23,7 @@ Lifetime achievement selections · 378 texts · 755 source notes
 | [Søren Kierkegaard](Genius/Philosophers/S%C3%B8ren%20Kierkegaard/) | 1813-05-05 | 1855-11-11 | 7 |
 | [Karl Marx](Genius/Philosophers/Karl%20Marx/) | 1818-05-05 | 1883-03-14 | 23 |
 | [Jacob Burckhardt](Genius/Philosophers/Jacob%20Burckhardt/) | 1818-05-25 | 1897-08-08 | 12 |
+| [Woodrow Wilson](Genius/Philosophers/Woodrow%20Wilson/) | 1856-12-28 | 1924-02-03 | 12 |
 | [Oswald Spengler](Genius/Philosophers/Oswald%20Spengler/) | 1880-05-29 | 1936-05-08 | 5 |
 | [Joseph A. Schumpeter](Genius/Philosophers/Joseph%20A.%20Schumpeter/) | 1883-02-08 | 1950-01-08 | 7 |
 | [Walter Benjamin](Genius/Philosophers/Walter%20Benjamin/) | 1892-07-15 | 1940-09-26 | 3 |
@@ -45,13 +46,12 @@ Lifetime achievement selections · 378 texts · 755 source notes
 
 ## [Talent](Talent/)
 
-Intellectuals · 16 texts · 28 source notes
+Intellectuals · 4 texts · 8 source notes
 
 ### [Historical Interpreters](Talent/Historical%20Interpreters/)
 
 | Collection | Born | Died | Texts |
 | :--- | ---: | ---: | ---: |
-| [Woodrow Wilson](Talent/Historical%20Interpreters/Woodrow%20Wilson/) | 1856-12-28 | 1924-02-03 | 12 |
 | [Carl L. Becker](Talent/Historical%20Interpreters/Carl%20L.%20Becker/) | 1873-09-07 | 1945-04-10 | 4 |
 
 ## Reading the collection

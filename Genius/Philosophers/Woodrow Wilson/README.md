@@ -1,6 +1,6 @@
 # Woodrow Wilson
 
-[Talent](../../) / [Historical Interpreters](../) · 12 texts · 20 source notes · [Full catalogue](../../../)
+[Genius](../../) / [Philosophers](../) · 12 texts · 20 source notes · [Full catalogue](../../../)
 
 ## Congressional Government: A Study in American Politics (1885)
 

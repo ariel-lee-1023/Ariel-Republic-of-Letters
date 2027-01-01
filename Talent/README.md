@@ -1,10 +1,10 @@
 # Talent
 
-[Ariel Republic of Letters](../) · Intellectuals · 16 texts · 28 source notes
+[Ariel Republic of Letters](../) · Intellectuals · 4 texts · 8 source notes
 
 | Category | Collections | Texts |
 | :--- | ---: | ---: |
-| [Historical Interpreters](Historical%20Interpreters/) | 2 | 16 |
+| [Historical Interpreters](Historical%20Interpreters/) | 1 | 4 |
 | [Conceptual Analysts](Conceptual%20Analysts/) | 0 | 0 |
 | [Empirical Synthesizers](Empirical%20Synthesizers/) | 0 | 0 |
 | [Modern Life Interpreters](Modern%20Life%20Interpreters/) | 0 | 0 |

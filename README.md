@@ -1,6 +1,6 @@
 # Ariel Republic of Letters
 
-**394 texts · 783 source notes · 25 author collections · 56 illustrations**
+**395 texts · 785 source notes · 26 author collections · 56 illustrations**
 
 A bilingual library of selected writings with Chinese translations. Browse by author below or use the [machine-readable catalogue](catalogue.jsonl) to work with the texts. Each chapter or independent piece has its own Markdown file. Where several notes cover one chapter, the text runs in source order with the notes collected at the end. Individual excerpts remain selections.
 
@@ -46,13 +46,19 @@ Lifetime achievement selections · 390 texts · 775 source notes
 
 ## [Talent](Talent/)
 
-Intellectuals · 4 texts · 8 source notes
+Intellectuals · 5 texts · 10 source notes
 
 ### [Historical Interpreters](Talent/Historical%20Interpreters/)
 
 | Collection | Born | Died | Texts |
 | :--- | ---: | ---: | ---: |
 | [Carl L. Becker](Talent/Historical%20Interpreters/Carl%20L.%20Becker/) | 1873-09-07 | 1945-04-10 | 4 |
+
+### [Imaginative Narrators](Talent/Imaginative%20Narrators/)
+
+| Collection | Born | Died | Texts |
+| :--- | ---: | ---: | ---: |
+| [George Orwell](Talent/Imaginative%20Narrators/George%20Orwell/) | 1903-06-25 | 1950-01-21 | 1 |
 
 ## Reading the collection
 
